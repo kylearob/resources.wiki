@@ -1,5 +1,5 @@
 * [Images](#images)
-    * [Stock Photos](#stock photos)
+    * [Stock Photos](#stock)
 * [Illustrations](#illustrations)
 * [Icons](#icons)
 * [Fonts](#fonts)
