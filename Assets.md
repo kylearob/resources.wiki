@@ -1,8 +1,8 @@
-* [Images](images)
-    * [Stock Photos](stock_photos)
-* [Illustrations](illustrations)
-* [Icons](icons)
-* [Fonts](fonts)
+* [Images](#images)
+    * [Stock Photos](#stock_photos)
+* [Illustrations](#illustrations)
+* [Icons](#icons)
+* [Fonts](#fonts)
 
 
 # Images
